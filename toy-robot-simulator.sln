@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "toy-robot", "toy-robot\toy-robot.csproj", "{6600E2FB-62B5-47BC-A007-44144D47D94A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6600E2FB-62B5-47BC-A007-44144D47D94A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6600E2FB-62B5-47BC-A007-44144D47D94A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6600E2FB-62B5-47BC-A007-44144D47D94A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6600E2FB-62B5-47BC-A007-44144D47D94A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0A135C3F-9640-4720-8732-7A4682C33593}
+	EndGlobalSection
+EndGlobal
